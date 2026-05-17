@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Hari Electrician</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Hari <span>Electrician</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="contact-wrapper">
+        <h2>Contact Us</h2>
+        <div class="info-labels">
+            <p><strong>📞 Phone Number:</strong> +91 7889078778</p>
+            <p><strong>📍 Service Area:</strong> Chandigarh, Panchkula, Mohali (Tricity)</p>
+        </div>
+
+        <form class="form-card" onsubmit="event.preventDefault(); alert('Inquiry Send! Hamari team aapse jald hi 7889078778 se contact karegi.');">
+            <input type="text" placeholder="Aapka Naam (Your Name)" required>
+            <input type="tel" placeholder="Aapka Mobile Number" pattern="[0-9]{10}" required>
+            <textarea rows="4" placeholder="Kaam ki details batayein (e.g., Automatic Water Sensor lagwana hai...)" required></textarea>
+            
+            <button type="submit" class="btn-call" style="width: 100%;">Send Booking Request</button>
+        </form>
+
+        <div style="margin-top: 30px; text-align: center;">
+            <a href="tel:+917889078778" class="btn-call" style="background: #25D366; color: white; box-shadow:none;">
+                📞 Direct Phone Call Karein
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Hari Electrician. All Rights Reserved. | Designed by Sushil
+    </footer>
+
+</body>
+</html>
